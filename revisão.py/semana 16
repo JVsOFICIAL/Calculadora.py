@@ -1,0 +1,82 @@
+#ROTEIR0 1:
+# matrizes nada mais são do que (listas sobre listas)
+
+Notas = [
+    [7,8,6],
+    [5,9,7],
+    [8,6,10]
+    ]
+
+
+# desafio 1 - percorrendo a lista com for
+for i in range(len(Notas)):
+    for j in range(len(Notas[i])):
+        print(Notas[i][j])
+
+
+
+
+
+# desafio 2 - soma total
+soma = 0
+for a in range(len(Notas)):
+    for b in range(len(Notas[i])):
+        soma += Notas[a][b]
+print("Soma total:", soma)
+
+# Desafio 3 - media e maior valor
+media = soma / 9
+print("media", media)
+
+print(max(Notas))
+
+# Questão 2
+print(Notas[1][1])
+
+for i in range(0,11):
+    print(i)
+
+
+
+
+
+
+
+
+
+#ROTEIRO 2:
+Notas = [
+    [7,8,6],
+    [5,9,7],
+    [8,6,10]
+    ]
+
+for i in range(len(Notas)):
+    soma_linha = 0
+    for j in range(len(Notas[i])):
+        soma_linha += Notas[i][j]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#ROTEIRO 3:
+vendas = [
+    [1200, 1500, 1100],
+    [1000, 1300, 1400],
+    [900, 1700, 1600]
+    ]
+soma = 0
+for i in range(len(vendas)):
+    for j in range(len(vendas[i])):
+        soma += vendas[a][b]
+print("Soma total:", soma)

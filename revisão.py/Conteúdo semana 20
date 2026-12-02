@@ -1,0 +1,137 @@
+# Funções em python
+# o que é uma função
+"""
+Uma função é um bloco de código 
+"""
+
+# Um comando para saudação
+
+def saudacao():
+    print("Olá")
+    print("Seja bem vindo")
+
+
+
+def saudacao_teste(): 
+    saudacao()
+
+saudacao_teste()
+
+
+# Sintaxe de função
+def soma_numeros (n1=1,n2=2):
+    soma=n1+n2
+    print(soma)
+
+# Executar
+soma_numeros()
+
+
+
+
+# Toda função possui um fluxo
+#oq é?
+
+# Iniciar o programa
+# Encontrar a chamada de função(Nome_da_funcao)
+# Executar a função (Chamando a função com o "()")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Returns
+
+
+def somar(a,b):
+    resultado = a + b
+    return resultado
+
+valor=somar(10,5)
+print(valor)
+
+
+
+
+
+
+
+# Escopo de variaveis
+# é a região onde uma variavel existe e pode ser acessada
+
+def calcular_media (nota1,nota2):
+    media=(nota1+nota2)/2
+    return media
+
+nota1 = 8
+nota2 = 6
+resultado = calcular_media(nota1,nota2)
+print("Média: ",resultado)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+def calcularValorFinal(valorBase,taxaDesconto):
+    valor_com_desconto = valorBase - (valor_base*(taxa_desonto/100))
+    return valor_com_desconto
+
+
+def exibir_recibo(nome_produto, valor_original, valor_pago):
+    economia = valor_original - valor_pago
+    print("--------------------")
+    print("Produto:  ",nome_produto)
+    print(f"Valor original: R$(valor_original:.2f)")
+    print(f"Valor pago: R${valor_pago:.2f}")
+    print(f"Economia: R${economia:.2f}")
+
+
+# Produto 1
+
+nome1 = input("Nome do produto: ")
+preco1 = float(input("Preco do produto"))
